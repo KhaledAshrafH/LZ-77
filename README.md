@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="LZ-77 Compression cover" width="100%" />
+<img src="LZ-77-cover-rounded.png" alt="LZ-77 Compression cover" width="100%" />
 
 # LZ-77 Compression
 
